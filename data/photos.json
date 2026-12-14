@@ -1,5 +1,17 @@
 [
   {
+    "id": "pexels:35045742",
+    "source": "pexels",
+    "source_kind": "search:portrait",
+    "original_url": "https://www.pexels.com/photo/portrait-of-local-man-in-karnali-province-nepal-35045742/",
+    "thumb_path": "thumbs/pexels-35045742.webp",
+    "author_name": "Pete Miller Portraits",
+    "author_url": "https://www.pexels.com/@petemiller",
+    "posted_at": "2026-12-14T16:48:53Z",
+    "exif": {},
+    "title": "Authentic portrait capturing cultural essence in Karnali Province, Nepal."
+  },
+  {
     "id": "pexels:325685",
     "source": "pexels",
     "source_kind": "search:portrait",
@@ -2386,17 +2398,5 @@
     "posted_at": "2026-11-09T21:34:04Z",
     "exif": {},
     "title": "A man with a beard wearing a navy baseball cap and glasses sitting at a table"
-  },
-  {
-    "id": "unsplash:xclBLn1qQxM",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/people-on-subway-with-ukulele-and-volleyball-xclBLn1qQxM",
-    "thumb_path": "thumbs/unsplash-xclBLn1qQxM.webp",
-    "author_name": "Keithen Schwahn",
-    "author_url": "https://unsplash.com/@keithen",
-    "posted_at": "2026-11-09T21:29:01Z",
-    "exif": {},
-    "title": "Two people on a subway train, one playing a ukulele and the other holding a volleyball"
   }
 ]
