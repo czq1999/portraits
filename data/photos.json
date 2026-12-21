@@ -564,6 +564,18 @@
     "title": "A child blowing bubbles with a toy while adults take photos in a parking lot"
   },
   {
+    "id": "unsplash:yvdI-eHjtLI",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/person-in-silhouette-against-snowy-window-yvdI-eHjtLI",
+    "thumb_path": "thumbs/unsplash-yvdI-eHjtLI.webp",
+    "author_name": "Alina Chernovolova",
+    "author_url": "https://unsplash.com/@alinachernovol",
+    "posted_at": "2026-12-08T13:47:23Z",
+    "exif": {},
+    "title": "A person in silhouette against a window overlooking snow-covered trees on a bright day"
+  },
+  {
     "id": "unsplash:ZcDRUIQkruc",
     "source": "unsplash",
     "source_kind": "topic:people",
@@ -732,6 +744,18 @@
     "title": "A woman with short dark hair wearing a brown scarf in dim green light"
   },
   {
+    "id": "unsplash:RUkOl2qRop0",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-with-scarf-in-green-tunnel-RUkOl2qRop0",
+    "thumb_path": "thumbs/unsplash-RUkOl2qRop0.webp",
+    "author_name": "Sou Jest",
+    "author_url": "https://unsplash.com/@soujest",
+    "posted_at": "2026-12-07T14:15:21Z",
+    "exif": {},
+    "title": "A woman with eyes closed wearing a scarf in a green lit tunnel"
+  },
+  {
     "id": "unsplash:QhczI1hluBE",
     "source": "unsplash",
     "source_kind": "topic:people",
@@ -742,6 +766,18 @@
     "posted_at": "2026-12-07T13:03:41Z",
     "exif": {},
     "title": "A woman with long hair wearing a pearl necklace in a sunlit field"
+  },
+  {
+    "id": "unsplash:tcn3ei3ByHQ",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-in-floral-corset-and-pearls-tcn3ei3ByHQ",
+    "thumb_path": "thumbs/unsplash-tcn3ei3ByHQ.webp",
+    "author_name": "Ali Karimiboroujeni",
+    "author_url": "https://unsplash.com/@alikarimibn",
+    "posted_at": "2026-12-07T13:03:41Z",
+    "exif": {},
+    "title": "A woman with long hair wearing a floral corset and pearl necklace in golden light"
   },
   {
     "id": "unsplash:U8zRW8a6A94",
@@ -1138,6 +1174,18 @@
     "posted_at": "2026-12-02T14:37:48Z",
     "exif": {},
     "title": "A man with glasses wearing a brown jacket holding a vintage camera"
+  },
+  {
+    "id": "unsplash:XQKp7GLmjss",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-taking-mirror-selfie-with-camera-XQKp7GLmjss",
+    "thumb_path": "thumbs/unsplash-XQKp7GLmjss.webp",
+    "author_name": "Hanna Lazar",
+    "author_url": "https://unsplash.com/@potokvarte",
+    "posted_at": "2026-12-02T14:26:05Z",
+    "exif": {},
+    "title": "A woman photographing her reflection in a mirror framed by large green leaves"
   },
   {
     "id": "unsplash:5pBDcOQ9e9Q",
@@ -1654,6 +1702,18 @@
     "posted_at": "2026-11-27T10:20:20Z",
     "exif": {},
     "title": "A woman with long dark hair in a black shirt against a red background"
+  },
+  {
+    "id": "unsplash:zynToILdvS4",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-in-black-blazer-on-red-zynToILdvS4",
+    "thumb_path": "thumbs/unsplash-zynToILdvS4.webp",
+    "author_name": "Vadim Yefremov",
+    "author_url": "https://unsplash.com/@yefrmv",
+    "posted_at": "2026-11-27T10:20:20Z",
+    "exif": {},
+    "title": "A woman in a black blazer sitting on a floor against a red background"
   },
   {
     "id": "unsplash:ryFK096sbfY",
@@ -2244,6 +2304,18 @@
     "title": "A bride and groom in silhouette kissing between tall pine trees in a forest"
   },
   {
+    "id": "unsplash:-Jnf-Q_yGFE",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-holding-portrait-sketch-in-studio--Jnf-Q_yGFE",
+    "thumb_path": "thumbs/unsplash--Jnf-Q_yGFE.webp",
+    "author_name": "Aleksandra Sapozhnikova",
+    "author_url": "https://unsplash.com/@rruprrup",
+    "posted_at": "2026-11-20T05:27:48Z",
+    "exif": {},
+    "title": "A woman in a white shirt holding a sketched self portrait in front of her face"
+  },
+  {
     "id": "unsplash:o75HsUDkMRk",
     "source": "unsplash",
     "source_kind": "topic:people",
@@ -2326,77 +2398,5 @@
     "posted_at": "2026-11-20T04:54:26Z",
     "exif": {},
     "title": "A woman in black clothing walking behind the silhouetted legs of a person"
-  },
-  {
-    "id": "unsplash:MXyxoudmxoE",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/child-opening-woven-toy-basket-MXyxoudmxoE",
-    "thumb_path": "thumbs/unsplash-MXyxoudmxoE.webp",
-    "author_name": "Ana Curcan",
-    "author_url": "https://unsplash.com/@annaacurcan",
-    "posted_at": "2026-11-18T22:35:14Z",
-    "exif": {},
-    "title": "A child in a beige coat opening a woven basket labeled toys on grass"
-  },
-  {
-    "id": "unsplash:bhzuw7Q4sJ8",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/child-in-leather-boots-and-tights-bhzuw7Q4sJ8",
-    "thumb_path": "thumbs/unsplash-bhzuw7Q4sJ8.webp",
-    "author_name": "Ana Curcan",
-    "author_url": "https://unsplash.com/@annaacurcan",
-    "posted_at": "2026-11-18T22:35:11Z",
-    "exif": {},
-    "title": "A child wearing white tights and brown leather boots standing in tall green grass"
-  },
-  {
-    "id": "unsplash:JMQrJwTZIag",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/child-holding-hand-of-adult-in-trench-JMQrJwTZIag",
-    "thumb_path": "thumbs/unsplash-JMQrJwTZIag.webp",
-    "author_name": "Ana Curcan",
-    "author_url": "https://unsplash.com/@annaacurcan",
-    "posted_at": "2026-11-18T22:32:40Z",
-    "exif": {},
-    "title": "A child holding the hand of an adult wearing a beige trench coat outdoors"
-  },
-  {
-    "id": "unsplash:fcFrfkXghes",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/man-touching-large-white-ceramic-vase-fcFrfkXghes",
-    "thumb_path": "thumbs/unsplash-fcFrfkXghes.webp",
-    "author_name": "Cuong Duyen Ceramics",
-    "author_url": "https://unsplash.com/@cuongduyenceramics",
-    "posted_at": "2026-11-18T15:42:50Z",
-    "exif": {},
-    "title": "An adult man in a black shirt touching a large white ceramic vase in a workshop"
-  },
-  {
-    "id": "unsplash:mSnxk3i-9u8",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/person-holding-ceramic-bowl-in-workshop-mSnxk3i-9u8",
-    "thumb_path": "thumbs/unsplash-mSnxk3i-9u8.webp",
-    "author_name": "Cuong Duyen Ceramics",
-    "author_url": "https://unsplash.com/@cuongduyenceramics",
-    "posted_at": "2026-11-18T15:42:50Z",
-    "exif": {},
-    "title": "A person in a dark shirt holding a white ceramic bowl in a pottery workshop"
-  },
-  {
-    "id": "unsplash:COQ0X4xSZFE",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/person-arranging-white-ceramic-vases-COQ0X4xSZFE",
-    "thumb_path": "thumbs/unsplash-COQ0X4xSZFE.webp",
-    "author_name": "Cuong Duyen Ceramics",
-    "author_url": "https://unsplash.com/@cuongduyenceramics",
-    "posted_at": "2026-11-18T15:42:50Z",
-    "exif": {},
-    "title": "A person in a dark shirt arranging white ceramic vases in a workshop"
   }
 ]
