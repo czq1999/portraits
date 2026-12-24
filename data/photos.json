@@ -312,6 +312,18 @@
     "title": "Man in a white shirt on a station balcony at sunset"
   },
   {
+    "id": "unsplash:3fncnBlRI90",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-taking-selfie-by-christmas-tree-3fncnBlRI90",
+    "thumb_path": "thumbs/unsplash-3fncnBlRI90.webp",
+    "author_name": "CHIBUIKE OKEKE",
+    "author_url": "https://unsplash.com/@89jpegs_",
+    "posted_at": "2026-12-11T01:14:03Z",
+    "exif": {},
+    "title": "A woman in a red sweater taking a selfie beside a decorated Christmas tree"
+  },
+  {
     "id": "pexels:16155640",
     "source": "pexels",
     "source_kind": "search:portrait",
@@ -886,6 +898,18 @@
     "posted_at": "2026-12-06T15:11:21Z",
     "exif": {},
     "title": "orange ;)"
+  },
+  {
+    "id": "unsplash:KwAwtXv949g",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/rolling-out-chocolate-cookie-dough-KwAwtXv949g",
+    "thumb_path": "thumbs/unsplash-KwAwtXv949g.webp",
+    "author_name": "Anna Khromova",
+    "author_url": "https://unsplash.com/@anna_khromova",
+    "posted_at": "2026-12-06T13:25:45Z",
+    "exif": {},
+    "title": "Cutting out chocolate Christmas cookies"
   },
   {
     "id": "unsplash:i_ohlaENs1M",
@@ -1872,6 +1896,30 @@
     "title": "A person in a white lace dress holding hands with a person in a beige suit"
   },
   {
+    "id": "unsplash:n04bX-4lZE4",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/person-looking-at-decorated-christmas-tree-n04bX-4lZE4",
+    "thumb_path": "thumbs/unsplash-n04bX-4lZE4.webp",
+    "author_name": "Lisa Marie Theck",
+    "author_url": "https://unsplash.com/@lisa_marie_theck",
+    "posted_at": "2026-11-25T19:12:05Z",
+    "exif": {},
+    "title": "Mixed race girl in front of a Christmas tree"
+  },
+  {
+    "id": "unsplash:uMyaAPXkeTg",
+    "source": "unsplash",
+    "source_kind": "topic:people",
+    "original_url": "https://unsplash.com/photos/woman-in-shimmering-dress-with-balloons-uMyaAPXkeTg",
+    "thumb_path": "thumbs/unsplash-uMyaAPXkeTg.webp",
+    "author_name": "Aleksandra Sapozhnikova",
+    "author_url": "https://unsplash.com/@rruprrup",
+    "posted_at": "2026-11-25T06:52:13Z",
+    "exif": {},
+    "title": "A woman with curly hair in a shimmering dress sitting among silver balloons"
+  },
+  {
     "id": "unsplash:Fyg5xAfW5Zg",
     "source": "unsplash",
     "source_kind": "topic:people",
@@ -2350,53 +2398,5 @@
     "posted_at": "2026-11-20T10:00:47Z",
     "exif": {},
     "title": "A man and a woman sitting on the floor against a grey concrete wall"
-  },
-  {
-    "id": "unsplash:XIwXPtv2pLk",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/woman-and-man-leaning-back-to-back-XIwXPtv2pLk",
-    "thumb_path": "thumbs/unsplash-XIwXPtv2pLk.webp",
-    "author_name": "Aleksandra Sapozhnikova",
-    "author_url": "https://unsplash.com/@rruprrup",
-    "posted_at": "2026-11-20T10:00:47Z",
-    "exif": {},
-    "title": "A woman and a man leaning back-to-back against a grey concrete wall"
-  },
-  {
-    "id": "unsplash:Gd5IKcfzRlE",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/child-riding-balance-bike-in-field-Gd5IKcfzRlE",
-    "thumb_path": "thumbs/unsplash-Gd5IKcfzRlE.webp",
-    "author_name": "Aleksandra Sapozhnikova",
-    "author_url": "https://unsplash.com/@rruprrup",
-    "posted_at": "2026-11-20T06:07:22Z",
-    "exif": {},
-    "title": "A child riding a balance bike through a grassy field during golden hour"
-  },
-  {
-    "id": "unsplash:UCqKjs48noY",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/two-hands-reaching-toward-bright-sun-UCqKjs48noY",
-    "thumb_path": "thumbs/unsplash-UCqKjs48noY.webp",
-    "author_name": "Aleksandra Sapozhnikova",
-    "author_url": "https://unsplash.com/@rruprrup",
-    "posted_at": "2026-11-20T05:54:47Z",
-    "exif": {},
-    "title": "Two hands reaching toward each other against a bright sun in a clear blue sky"
-  },
-  {
-    "id": "unsplash:GTS31-8Tpss",
-    "source": "unsplash",
-    "source_kind": "topic:people",
-    "original_url": "https://unsplash.com/photos/bride-and-groom-kissing-in-forest-GTS31-8Tpss",
-    "thumb_path": "thumbs/unsplash-GTS31-8Tpss.webp",
-    "author_name": "Aleksandra Sapozhnikova",
-    "author_url": "https://unsplash.com/@rruprrup",
-    "posted_at": "2026-11-20T05:30:35Z",
-    "exif": {},
-    "title": "A bride and groom in silhouette kissing between tall pine trees in a forest"
   }
 ]
